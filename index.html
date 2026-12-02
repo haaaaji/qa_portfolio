@@ -1,14 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>하지연의 QA 엔지니어 포트폴리오</title>
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>하지연의 QA 엔지니어 포트폴리오</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<style>
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
         
         /* 💜 연보라색 & 파스텔 톤 색상 정의 */
@@ -391,568 +390,393 @@
     </style>
 </head>
 <body>
+<header data-aos="fade-down" data-aos-duration="1000">
+<h1>하지연</h1>
+<div class="contact-info">
 
-    <header data-aos="fade-down" data-aos-duration="1000">
-        <h1>하지연</h1>
-        <div class="contact-info">
-            <span><i class="fas fa-phone"></i> 010-8975-1583</span>
-            <span><i class="fas fa-envelope"></i> hajix0x@naver.com</span>
-            <span><i class="fas fa-briefcase"></i> 테크니컬 QA 엔지니어</span>
-        </div>
-    </header>
-
-    <section data-aos="fade-up" data-aos-duration="1000">
-        <h2><i class="fas fa-user-tie"></i>소개 (About Me)</h2>
-        <div class="about-text">
-    ZTNA 보안 인프라 및 네트워크 무결성 검증부터 가상화 기반 E2E 품질 보증, <strong>Jira 기반 고객사 이슈(VOC) 트래킹 및 결함 라이프사이클 관리</strong>까지 폭넓은 전문성을 보유한 QA 엔지니어입니다. Wireshark 패킷 분석과 iperf3 대역폭 프로파일링으로 근본 원인을 추적하며, 정량적 데이터 기반의 품질 보증 체계를 구축하여 시스템 안정성과 고객 신뢰를 극대화합니다.
-        </div>
-    </section>
-
-    <section data-aos="fade-up" data-aos-duration="1000">
-        <h2><i class="fas fa-laptop-code"></i>핵심 역량 (Core Skills)</h2>
-        <div class="skills-container">
-            <div class="skill-item" data-skill="Jira" data-desc="고객사 이슈 트래킹, 결함 생명주기 관리 및 팀원 업무 분배(Task Allocation)를 통한 리소스 병목 해소">
-                <i class="fas fa-ticket-alt"></i>
-                <span class="skill-name">Jira</span>
-            </div>
-            <div class="skill-item" data-skill="Redmine" data-desc="프로젝트 진척도 관리, 일감 관리를 통한 결함(Issue) 추적 및 이력 관리">
-                <i class="fas fa-tasks"></i>
-                <span class="skill-name">Redmine</span>
-            </div>
-            <div class="skill-item" data-skill="Python" data-desc="웹페이지 UI E2E 테스트 자동화 스크립트 작성 및 반복 리그레션 테스트 효율화">
-                <i class="fab fa-python"></i>
-                <span class="skill-name">Python</span>
-            </div>
-            <div class="skill-item" data-skill="VMware ESXi" data-desc="가상화(Virtualization) 인프라 기반의 다중 OS 및 독립된 테스트베드 프로비저닝">
-                <i class="fas fa-server"></i>
-                <span class="skill-name">VMware ESXi</span>
-            </div>
-            <div class="skill-item" data-skill="Docker" data-desc="Docker Compose 기반 멀티 RDBMS 컨테이너 환경 구축 및 격리된 테스트베드 자동화 배포">
-                <i class="fab fa-docker"></i>
-                <span class="skill-name">Docker</span>
-            </div>
-            <div class="skill-item" data-skill="Wireshark" data-desc="L4-L7 네트워크 패킷 캡처 및 지연/손실 Root Cause 규명, 통신 무결성 검증">
-                <i class="fas fa-network-wired"></i>
-                <span class="skill-name">Wireshark</span>
-            </div>
-            <div class="skill-item" data-skill="AWS" data-desc="글로벌 클라우드 인프라 활용 및 리전(Region)별 가용성·성능 프로파일링 테스트">
-                <i class="fab fa-aws"></i>
-                <span class="skill-name">AWS</span>
-            </div>
-            <div class="skill-item" data-skill="iPerf3" data-desc="WireGuard/VPN 대역폭 측정, 패킷 손실률 계측 및 시스템 가용 임계치(Ceiling) 도출">
-                <i class="fas fa-wave-square"></i>
-                <span class="skill-name">iPerf3</span>
-            </div>
-            <div class="skill-item" data-skill="MariaDB" data-desc="쿼리(Query) 조회를 통한 백엔드 데이터 무결성 검증 및 인서트/업데이트 데이터 매칭 테스트">
-                <i class="fas fa-database"></i>
-                <span class="skill-name">MariaDB</span>
-            </div>
-            <div class="skill-item" data-skill="Cleopatra" data-desc="인증서 관리 및 패킷 암복호화 검증을 통한 네트워크 보안 기능 및 데이터 전송 안전성 테스트">
-                <i class="fas fa-cube"></i>
-                <span class="skill-name">Cleopatra</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- 📑 팝업 모달 HTML -->
-    <div class="modal-overlay" id="skillModal">
-        <div class="modal-box">
-            <button class="modal-close" id="modalClose">&times;</button>
-            <div class="modal-header">
-                <i id="modalIcon" class="fas fa-cube"></i>
-                <span id="modalTitle">Skill Title</span>
-            </div>
-            <div class="modal-body" id="modalDesc">
+<span><i class="fas fa-envelope"></i> hajix0x@naver.com</span>
+<span><i class="fas fa-briefcase"></i> 테크니컬 QA 엔지니어</span>
+</div>
+</header>
+<section data-aos="fade-up" data-aos-duration="1000">
+<h2><i class="fas fa-user-tie"></i>소개 (About Me)</h2>
+<div class="about-text">약 8년간 금융 IT 서비스 운영 및 품질 검증부터 XR 콘텐츠와 ZTNA 기반 보안 솔루션 QA까지 다양한 실무 경험을 쌓아 왔습니다. 테스트 인프라 구축, 고객사 환경 재현, 시스템 로그 및 네트워크 패킷 분석을 통해 기술적 문제 해결과 서비스 안정성 향상에 기여하는 엔지니어입니다.</div>
+</section>
+<section data-aos="fade-up" data-aos-duration="1000">
+<h2><i class="fas fa-laptop-code"></i>핵심 역량 (Core Skills)</h2>
+<div class="skills-container">
+<div class="skill-item" data-desc="고객사 이슈 추적, 결함 관리 및 검증 업무 조율" data-skill="Jira">
+<i class="fas fa-ticket-alt"></i>
+<span class="skill-name">Jira</span>
+</div>
+<div class="skill-item" data-desc="결함 추적 및 처리 이력 관리" data-skill="Redmine">
+<i class="fas fa-tasks"></i>
+<span class="skill-name">Redmine</span>
+</div>
+<div class="skill-item" data-desc="웹 UI 테스트 자동화 스크립트 작성" data-skill="Python">
+<i class="fab fa-python"></i>
+<span class="skill-name">Python</span>
+</div>
+<div class="skill-item" data-desc="다중 OS 가상 머신 및 테스트 환경 구축" data-skill="VMware ESXi">
+<i class="fas fa-server"></i>
+<span class="skill-name">VMware ESXi</span>
+</div>
+<div class="skill-item" data-desc="Docker Compose 기반 4종 RDBMS 테스트 환경 구축" data-skill="Docker">
+<i class="fab fa-docker"></i>
+<span class="skill-name">Docker</span>
+</div>
+<div class="skill-item" data-desc="네트워크 패킷 캡처 및 통신 장애 분석" data-skill="Wireshark">
+<i class="fas fa-network-wired"></i>
+<span class="skill-name">Wireshark</span>
+</div>
+<div class="skill-item" data-desc="Locust 분산 부하 테스트 환경 구성" data-skill="AWS">
+<i class="fab fa-aws"></i>
+<span class="skill-name">AWS</span>
+</div>
+<div class="skill-item" data-desc="VPN 네트워크 처리량 및 패킷 손실률 측정" data-skill="iPerf3">
+<i class="fas fa-wave-square"></i>
+<span class="skill-name">iPerf3</span>
+</div>
+<div class="skill-item" data-desc="SQL 조회 및 계정 동기화 기능 검증" data-skill="MariaDB">
+<i class="fas fa-database"></i>
+<span class="skill-name">MariaDB</span>
+</div>
+<div class="skill-item" data-desc="암복호화 기능 검증" data-skill="Cleopatra">
+<i class="fas fa-cube"></i>
+<span class="skill-name">Cleopatra</span>
+</div>
+</div>
+</section>
+<!-- 📑 팝업 모달 HTML -->
+<div class="modal-overlay" id="skillModal">
+<div class="modal-box">
+<button class="modal-close" id="modalClose">×</button>
+<div class="modal-header">
+<i class="fas fa-cube" id="modalIcon"></i>
+<span id="modalTitle">Skill Title</span>
+</div>
+<div class="modal-body" id="modalDesc">
                 Skill Description
             </div>
-        </div>
-    </div>
-
-    <!-- 📇 경력 및 프로젝트 섹션 -->
-    <section data-aos="fade-up" data-aos-duration="1000">
-        <h2><i class="fas fa-history"></i>경력 및 프로젝트 (Experience)</h2>
-        
-        <button id="toggleExpBtn" class="toggle-btn">
-            <span>경력사항 상세 보기</span>
-            <i class="fas fa-chevron-down"></i>
-        </button>
-
-        <div id="experience-section" class="fold-content">
-            
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div class="job-title">ZTNA 기반 보안 인프라 검증 및 네트워크 품질 보증(QA) 체계 고도화</div>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">1. VMware ESXi 기반의 가상화 테스트 인프라 설계 및 멀티 OS 환경 구축</div>
-                    <ul>
-                        <li>Linux/Windows 등 이기종 OS 환경의 가상 머신(VM) 프로비저닝 및 테스트베드 최적화 운영</li>
-                        <li>Multi-OS(Windows, macOS, Android, iOS) 클라이언트 환경별 테스트베드 구축 및 크로스 플랫폼 호환성·안정성 검증</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">2. 네트워크 패킷 분석 및 보안 무결성 검증을 통한 심층 트러블슈팅</div>
-                    <ul>
-                        <li>Wireshark 기반 패킷 분석으로 네트워크 지연 및 통신 결함의 Root Cause 분석 및 해결 지원</li>
-                        <li>iperf3를 활용한 보안 터널링 구간별 네트워크 대역폭 및 패킷 손실률 측정·분석</li>
-                        <li>VPN 터널링 무결성 및 암호화 프로토콜 검증, VS Code 기반 로그 파싱을 통한 시스템 오류 진단</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">3. Locust 및 AWS 환경 기반의 대규모 분산 부하 테스트 및 성능 최적화</div>
-                    <ul>
-                        <li>대규모 트래픽 시나리오 설계를 통한 시스템 임계치 측정 및 인프라 병목 지점 식별</li>
-                        <li>성능 지표(TPS, Latency 등) 분석을 통한 서버 리소스 최적화 및 확장 가이드 제시</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">4. Full-Stack QA 커버리지 확보 및 엔드투엔드(E2E) 품질 검증 수행</div>
-                    <ul>
-                        <li>API 연동 정합성 및 DB 서버(MariaDB, PostgreSQL 등) 데이터 무결성 검증 프로세스 주도</li>
-                        <li>플랫폼(Desktop/Mobile)별 특성을 고려한 결함 분석 및 사용자 경험(UX/UI) 고도화 제안</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">5. 고객사 이슈 트래킹 고도화 및 Jira 기반 QA 프로젝트·팀 리소스 매니지먼트</div>
-                    <ul>
-                        <li><strong>Jira 기반 VOC/결함 수명 주기 관리 및 업무 분배:</strong> 인입되는 고객사 이슈의 영향도 및 긴급도를 분석하여 팀원 역량에 따른 최적의 업무 분배(Task Allocation) 및 협업 조율</li>
-                        <li><strong>실무 중심 검증 기여 및 주요 고객사 이슈 해결 주도 (전체 이슈의 70.3% 실무 커버):</strong>
-                            <ul>
-                                <li>단순 티켓 할당을 넘어 심층 분석, 재현 환경 구성, 로그/패킷 분석, 재검증(Re-test) 전 과정 주도</li>
-                                <li>최근 9개월간 QA팀 전체 Jira 이슈 <strong>222건 중 156건(70.3%)</strong> 실무 처리 및 검증 완수</li>
-                                <li>ITS-QA(고객사 인입 이슈) 155건 중 107건(69.0%), PC2X(클라이언트 이슈) 21건 중 17건(81.0%), ITS(QA 이슈 검증) 46건 중 32건(69.6%) 집중 해결</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div class="job-title">XR 기반 실감형 솔루션 품질 보증 및 최적화</div>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">1. XR 콘텐츠 특화 시나리오 기반의 테스트 케이스 설계 및 최적화</div>
-                    <ul>
-                        <li>3D 환경 내 상호작용, 공간 인식 및 렌더링 성능 검증을 포함한 고품질 TC 작성</li>
-                        <li>요구사항 명세 분석을 통한 기기별 하드웨어 성능 및 예외 상황 대응 검증 설계</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">2. 산업·건축 시공용 XR 디지털 품질관리 솔루션 검증 및 모델링 리뷰</div>
-                    <ul>
-                        <li>3D 설계 모델링의 모바일 환경 최적화 상태 리뷰 및 실감형 데이터 정합성 검증</li>
-                        <li>건축 현장 맞춤형 모바일 테스트 수행을 통해 시공 품질 관리 프로세스의 디지털 전환 기여</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">3. 실감형 교육·전시 XR 솔루션 프로젝트 품질 보증(QA) 수행</div>
-                    <ul>
-                        <li>교육용 XR 콘텐츠의 학습 몰입도를 저해하는 인터랙션 오류 및 UI/UX 결함 집중 탐지</li>
-                        <li>대규모 트래픽이 발생하는 전시회 환경을 고려한 서비스 안정성 및 기기 호환성 테스트 주도</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">4. XR 기반 실시간 원격 협업 플랫폼의 성능 및 데이터 동기화 검증</div>
-                    <ul>
-                        <li>다중 접속 환경에서의 음성/영상 데이터 동기화 및 지연 시간 테스트 수행</li>
-                        <li>원격 사용자 간의 3D 에셋 공유 및 상호작용 기능의 안정성 확보를 위한 통합 테스트 완수</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div class="job-title">금융 솔루션 모니터링 및 시스템 고도화 (나이스평가정보)</div>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">1. Python 기반 UI 자동화 테스트 구축 및 데일리 모니터링 최적화</div>
-                    <ul>
-                        <li>나이스 지키미 및 제휴 사이트 대상 자동화 스크립트 도입으로 반복 테스트 공수 30% 절감</li>
-                        <li>일일 점검 프로세스 자동화를 통해 이슈 발견 시점 단축 및 리소스 효율성 극대화</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">2. mTworks를 활용한 모바일 앱 회귀 테스트(Regression Test) 자동화</div>
-                    <ul>
-                        <li>주요 시나리오별 자동화 스크립트 작성 및 다기종 디바이스 대상 데일리 모니터링 수행</li>
-                        <li>앱 업데이트 시 발생할 수 있는 결함 조기 발견 및 배포 안정성 확보</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">3. Jira/Redmine 기반의 데이터 중심 결함 관리</div>
-                    <ul>
-                        <li>결함 수명 주기 데이터 분석을 통한 병목 구간 식별 및 리포트 작성</li>
-                        <li>정량적 지표 기반의 주간/월간 리포트 작성을 통해 부서 간 원활한 의사결정 지원</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div class="job-title">금융 모바일 앱 품질 보증 및 테스트 프로세스 고도화 (키움증권 영웅문S 리뉴얼)</div>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">1. 요구사항 분석 기반의 테스트 케이스 설계 및 고도화</div>
-                    <ul>
-                        <li>서비스 기획서 및 명세 분석을 통해 예외 케이스를 포함한 기능/비기능 TC 작성</li>
-                        <li>테스트 커버리지 분석을 통한 기존 TC 최적화 및 현행화 유지</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">2. AOS/iOS 멀티 플랫폼 대상 단계별 테스트(단위·통합·시스템) 수행</div>
-                    <ul>
-                        <li>각 OS 가이드라인 및 최신/하위 버전 호환성 등 플랫폼 특화 이슈 검증</li>
-                        <li>기능별 단위 테스트부터 서비스 전반의 시스템 테스트까지 단계별 검증으로 앱 서비스 품질 확보</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">3. Mantis 기반의 결함 라이프사이클 관리 및 정밀 이슈 리포팅</div>
-                    <ul>
-                        <li>결함의 재현 경로, 로그, 환경 정보 등을 포함한 체계적인 이슈 리포트 작성으로 수정 소요 시간 단축</li>
-                        <li>결함 심각도 및 우선순위 할당을 통한 효율적인 릴리즈 의사결정 지원</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div class="job-title">금융 솔루션 운영 및 서비스 품질 관리 고도화</div>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">1. 코스콤 CheckExpert 플랫폼 기반 실시간 금융 데이터 및 서비스 모니터링</div>
-                    <ul>
-                        <li>실시간 시세 데이터 및 주요 지표의 정상 가동 상태를 점검하여 서비스 가동률 유지</li>
-                        <li>장애 징후 선제적 포착 및 유관 부서 전파를 통한 서비스 중단 리스크 최소화</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">2. 거래소 시스템 신규 고도화 프로젝트 참여 및 사용자 요구사항 검증</div>
-                    <ul>
-                        <li>신규 개편 시스템의 기능 적합성 테스트 및 사용자 관점의 사용성 점검 수행</li>
-                        <li>고객 피드백 기반의 개선 요구사항을 분석하여 실제 시스템 반영을 위한 QA 프로세스 완수</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">3. 원격 기술 지원을 통한 고객 환경별 이슈 해결 및 기술 데스크 운영</div>
-                    <ul>
-                        <li>사용자 측면의 장애 상황을 원격으로 진단하고 신속한 트러블슈팅을 통해 서비스 연속성 보장</li>
-                        <li>복잡한 기술적 이슈를 고객 눈높이에 맞춰 설명하여 고객 만족도 및 신뢰도 향상</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">4. 글로벌 금융 시장 데이터 동기화 및 거래소별 휴장일 정보 정합성 관리</div>
-                    <ul>
-                        <li>국가별 거래소 데이터를 수집·검증하여 금융 캘린더의 데이터 무결성 확보</li>
-                        <li>정확한 휴장일 데이터 관리를 통해 시스템 자동 스케쥴링 오류 방지 및 운영 효율성 제고</li>
-                    </ul>
-                </div>
-                <div class="task-group">
-                    <div class="task-title">5. 솔루션 결함 탐지 및 소프트웨어 품질 개선 프로세스 주도</div>
-                    <ul>
-                        <li>프로그램 내 잠재적 오류를 상시 검출하고, 수정 사항에 대한 회귀 테스트 수행</li>
-                        <li>반복되는 오류 패턴을 분석하여 근본적인 시스템 품질 향상 및 안정화에 기여</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div> 
-    </section>
-
-    <!-- 🛠️ 심층 트러블슈팅 사례 섹션 (토글 버튼 클릭 시 펼침) -->
-    <section data-aos="fade-up" data-aos-duration="1000">
-        <h2><i class="fas fa-tools"></i>심층 트러블슈팅 사례 (Troubleshooting)</h2>
-
-        <button id="toggleTroubleBtn" class="toggle-btn">
-            <span>트러블슈팅 사례 보기</span>
-            <i class="fas fa-chevron-down"></i>
-        </button>
-
-        <div id="troubleshooting-section" class="fold-content">
-            
-            <!-- [Case 01] WireGuard UDP 대역폭 트러블슈팅 카드 -->
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div style="margin-bottom: 8px;">
-                        <span class="tag-pill primary">Network QA</span>
-                        <span class="tag-pill accent">Performance Bottleneck</span>
-                    </div>
-                    <div class="job-title">[Case 01] WireGuard VPN 게이트웨이 UDP 대역폭 한계치 검증 및 세션 크래시 예방을 위한 QoS 정책 수립</div>
-                </div>
-
-                <div class="trouble-summary-grid">
-                    <div class="trouble-summary-item">
-                        <span>프로토콜 & 도구</span>
-                        <p>WireGuard, UDP, iperf3</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>가용 임계치 (Ceiling)</span>
-                        <p style="color: #cf222e;">204 Mbps (초과 시 유실률 79%+)</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>품질 보증 결과 (Impact)</span>
-                        <p style="color: #1a7f37;">150Mbps QoS 상한선 수립 & 크래시 방지</p>
-                    </div>
-                </div>
-
-                <div class="task-group">
-                    <div class="task-title">1. 문제 상황 및 검증 배경 (Context & Challenge)</div>
-                    <ul>
-                        <li>대규모 트래픽 인입 시 WireGuard VPN 터널 및 게이트웨이의 UDP 실효 처리 한계와 장애 리스크를 사전 파악하기 위한 가용 임계점 측정 필요</li>
-                        <li><strong>방화벽 인바운드 차단 난관:</strong> 보안 게이트웨이 특성상 외부에서 유입되는 트래픽이 차단되어 일반적인 경로(Windows 클라이언트 ➔ Linux 게이트웨이) 송신 시 <code>Connection timed out</code> 발생 및 측정 불가</li>
-                    </ul>
-                </div>
-
-                <div class="task-group">
-                    <div class="task-title">2. 해결 전략 및 테스트베드 설계 (Strategy)</div>
-                    <ul>
-                        <li><strong>역방향 타격(Reverse Role) 모델 설계:</strong> 아웃바운드 허용 정책을 활용해 Windows PC를 수신 서버(<code>-s</code>)로 열고, Linux 게이트웨이에서 역방향으로 송신(<code>-c</code>)하도록 역할을 반전시켜 방화벽 제약을 우회하고 순수 터널링 대역폭 계측 환경 구축</li>
-                        <li><strong>점진적 가압 시나리오 수립:</strong> 시스템 마비를 방지하기 위해 3단계(50M~100M Baseline ➔ 300M~800M 임계점 추적 ➔ 1G 스트레스)로 부하를 점진적으로 주입</li>
-                    </ul>
-                </div>
-
-                <div class="task-group">
-                    <div class="task-title">3. 심층 분석 및 병목 원인 규명 (Root Cause)</div>
-                    <div style="text-align: center; margin: 20px 0;">
-    <img src="diagram_case01.png" alt="방화벽 인바운드 차단 및 역방향 UDP 우회 분석" style="max-width: 100%; height: auto; border: 1px solid #e1e4e8; border-radius: 8px; background-color: #ffffff; padding: 10px;">
 </div>
-                    <ul>
-                        <li><strong>Throughput Ceiling 식별:</strong> 송신 대역폭을 300M에서 1G까지 증설해도 수신 Bitrate는 <strong>204Mbps 구간에서 정체(Bottleneck Wall)</strong>되는 물리적 처리 한계점 포착</li>
-                        <li><strong>장비 크래시 결함 현상 재현:</strong> 한계치 초과 유입 시 패킷 유실률이 <strong>최대 79% 이상</strong> 치솟으며, 800M~1G 구간에서 수신 처리량 완전 마비(<code>0.00 bits/sec</code>) 및 세션 거부로 터널이 다운되는 결함 증상 입증</li>
-                    </ul>
-                </div>
+</div>
+<!-- 📇 경력 및 프로젝트 섹션 -->
+<section data-aos="fade-up" data-aos-duration="1000">
+<h2><i class="fas fa-history"></i>경력 및 프로젝트 (Experience)</h2>
+<button class="toggle-btn" id="toggleExpBtn">
+<span>경력사항 상세 보기</span>
+<i class="fas fa-chevron-down"></i>
+</button>
+<div class="fold-content" id="experience-section">
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div class="job-title">ZTNA 기반 보안 솔루션 품질 검증 및 고객사 기술 트러블슈팅</div>
+</div>
 
-                <div class="task-group">
-                    <div class="task-title">4. 조치 및 엔지니어링 임팩트 (Resolution & Impact)</div>
-                    <ul>
-                        <li><strong>QoS 대역폭 상한선 가이드 수립:</strong> 게이트웨이 가용 한계치(204Mbps)의 70~80% 수준인 <strong>150Mbps QoS 상한선</strong>을 공식 제안하여 급격한 트래픽 스파이크에도 터널이 강제 다운되지 않도록 인프라 안전 마진 확보</li>
-                        <li><strong>운영 및 테스트 표준화 가이드 자산화:</strong> Windows 공용/개인 방화벽 필수 예외 처리 절차 및 테스트 중 프로세스 행(Hang) 발생 시 강제 종료/세션 복구(<code>sudo pkill -9 iperf3</code>) 대응 매뉴얼 문서화 공유</li>
-                    </ul>
-                </div>
-            </div>
 
-            <!-- [Case 02] Docker 기반 멀티 RDBMS 계정 동기화 트러블슈팅 카드 -->
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div style="margin-bottom: 8px;">
-                        <span class="tag-pill primary">Infra & Virtualization</span>
-                        <span class="tag-pill accent">Docker / Multi-RDBMS</span>
-                    </div>
-                    <div class="job-title">[Case 02] Docker 기반 4대 RDBMS 통합 구축 오류 해결 및 ZTNA 컨트롤러 계정 동기화 무결성 검증</div>
-                </div>
 
-                <div class="trouble-summary-grid">
-                    <div class="trouble-summary-item">
-                        <span>대상 DB 엔진 (4종)</span>
-                        <p>Oracle 21c, MS-SQL 2022, MariaDB 11.4, PostgreSQL 16.3</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>구축 인프라 & 도구</span>
-                        <p style="color: #836df3;">VMware ESXi (Ubuntu 22.04 VM), Docker Compose, DBeaver</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>품질 검증 목표</span>
-                        <p style="color: #1a7f37;">고객사 이종 DB별 사용자 계정·조직도 자동 동기화 무결성 확보</p>
-                    </div>
-                </div>
 
-                <div class="task-group">
-                    <div class="task-title">1. 프로젝트 배경 및 테스트 인프라 아키텍처 설계</div>
-                    <ul>
-                        <li>고객사마다 상이한 기간계 DB 환경(Oracle, MS-SQL, MySQL 계열, PostgreSQL)에 대응하기 위해, 단일 VM 환경에서 4대 RDBMS를 격리·운용할 수 있는 통합 테스트베드 필요성 대두</li>
-                        <li><strong>Docker Compose 기반 원스톱 프로비저닝:</strong> VMware ESXi 상의 Ubuntu VM에 <code>docker-compose.yml</code> 파이프라인을 구축하여 포트 포워딩(1521, 1433, 3306, 5432) 및 초기 볼륨을 코드 기반으로 자동화 배포</li>
-                    </ul>
-                </div>
 
-                <div class="task-group">
-                    <div class="task-title">2. 컨테이너 빌드 트러블슈팅 및 가용성 확보</div>
-                    <ul>
-                        <li><strong>Oracle 컨테이너 구동 실패 해결:</strong> <code>gvenzl/oracle-xe:21-slim</code> 구동 시 필수 환경변수(<code>APP_PASSWORD</code>) 누락으로 인한 컨테이너 크래시 분석 및 YAML 설정 보완을 통해 <code>XEPDB1 Pluggable DB</code> 정상 가동 완료</li>
-                        <li><strong>Docker 캐시/버전 충돌 해결:</strong> 이전 이미지 잔여 메타데이터로 인한 <code>KeyError: 'ContainerConfig'</code> 예외 발생 시, <code>docker-compose down --rmi all --volumes</code> 파이프라인을 통해 충돌 볼륨을 완전 초기화하고 클린 빌드 표준 절차 수립</li>
-                    </ul>
-                </div>
+<div class="task-group"><div class="task-title">1. VMware ESXi 기반 테스트 인프라 구축 및 운영</div><ul><li>Linux/Windows 가상 머신 구성 및 제품 설치·업데이트 검증</li><li>Docker Compose 기반 Oracle, Microsoft SQL Server, MariaDB, PostgreSQL 테스트 환경 구축</li></ul></div><div class="task-group"><div class="task-title">2. 네트워크 패킷 및 시스템 로그 분석</div><ul><li>Wireshark 및 iperf3를 활용한 통신 장애 분석 및 처리량 측정</li><li>SSL VPN, IPsec, WireGuard 연결 및 통신 검증</li><li>시스템 로그 분석을 통한 오류 발생 구간 확인 및 장애 재현</li></ul></div><div class="task-group"><div class="task-title">3. Locust 및 AWS 기반 부하 테스트</div><ul><li>분산 부하 테스트 환경 구성 및 트래픽 시나리오 설계</li><li>응답 시간, 요청 처리량 및 오류율 확인</li></ul></div><div class="task-group"><div class="task-title">4. 멀티 플랫폼 및 E2E 품질 검증</div><ul><li>Controller, Gateway, Agent 간 기능 연동 및 계정 동기화 검증</li><li>Windows, macOS, Android, iOS 기능·호환성·회귀 검증</li><li>사용자 인증, MFA 및 접근 제어 정책 검증</li></ul></div><div class="task-group"><div class="task-title">5. 고객사 기술 이슈 대응 및 Jira 기반 QA 관리</div><ul><li>고객사 환경 재현, 로그·패킷 분석 및 수정 사항 재검증</li><li>이슈 영향도와 긴급도에 따른 검증 우선순위 설정 및 유관 부서 협업</li></ul></div></div>
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div class="job-title">XR 기반 실감형 콘텐츠 및 솔루션 품질 검증</div>
+</div>
 
-                <div class="task-group">
-                    <div class="task-title">3. ZTNA 컨트롤러 사용자 계정(User Sync) 연동 검증</div>
-                    <ul>
-                        <li><strong>엔진별 드라이버 및 접속 파라미터 정합성 검증:</strong> SID/Service Name 구분이 필요한 Oracle(<code>xepdb1</code>)부터 스키마·인코딩이 상이한 MS-SQL, MariaDB, PostgreSQL의 컨트롤러 연동 무결성 검증</li>
-                        <li><strong>계정 동기화 수명 주기(Lifecycle) 테스트:</strong> DBeaver를 활용한 사용자 테이블(<code>tb_user_new</code>) 시드 데이터(Insert/Update/Delete) 조작 후, ZTNA 컨트롤러 인가 정책 및 사용자 목록에 실시간 무결성 반영 여부 확인</li>
-                    </ul>
-                </div>
 
-                <div class="task-group">
-                    <div class="task-title">4. 성과 및 가치 (Impact)</div>
-                    <ul>
-                        <li>각기 다른 4대 RDBMS 환경을 물리 서버나 개별 VM이 아닌 <strong>단일 호스트 컨테이너화</strong>함으로써 테스트 인프라 리소스 소모 및 환경 셋업 소요 시간 대폭 단축</li>
-                        <li>고객사별 다양한 기간계 DB 도입 시 발생할 수 있는 드라이버 호환성 및 동기화 누락 이슈를 사전에 100% 차단하는 표준 테스트 시나리오 및 가이드라인 자산화</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <!-- [Case 03] 글로벌 분산 Locust 기반 CDN 대용량 파일 부하 테스트 -->
-            <div class="card" data-aos="fade-up">
-                <div class="card-header">
-                    <div style="margin-bottom: 8px;">
-                        <span class="tag-pill primary">Performance QA</span>
-                        <span class="tag-pill accent">Distributed Load Test</span>
-                    </div>
-                    <div class="job-title">[Case 03] AWS 크로스 리전(한국-미국) Locust 분산 클러스터 구축 및 180MB+ 대용량 바이너리 다운로드 부하 최적화</div>
-                </div>
 
-                <div class="trouble-summary-grid">
-                    <div class="trouble-summary-item">
-                        <span>도구 & 인프라</span>
-                        <p>Locust v2.43.3, Python 3.11, AWS Multi-Region</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>부하 규모 (Target)</span>
-                        <p style="color: #cf222e;">VUser 1,000명 / 8개 Worker 프로세스 / 대용량 파일 스트리밍</p>
-                    </div>
-                    <div class="trouble-summary-item">
-                        <span>품질 보증 결과 (Impact)</span>
-                        <p style="color: #1a7f37;">워커 메모리 OOM 방어 & 프로세스 하트비트 유지 (2h 완주)</p>
-                    </div>
-                </div>
 
-                <div class="task-group">
-                    <div class="task-title">1. 문제 상황 및 검증 배경 (Context & Challenge)</div>
-                    <ul>
-                        <li><strong>글로벌 CDN 엔드포인트 대상 부하 검증:</strong> 실제 서비스 인입 환경(해외 리전)을 모사하여 1,000명의 동시 사용자가 180MB+ 규모의 패키지 바이너리를 다운로드할 때의 인프라 임계치 계측 필요</li>
-                        <li><strong>단일 인젝터 장비의 자원 한계:</strong> 대용량 파일 동시 요청 시 로컬 부하 발생 장비의 CPU/메모리 고갈로 Locust 워커의 하트비트(Heartbeat) 유실 및 마스터 세션 단절 위험 발생</li>
-                        <li><strong>레거시 환경 의존성 충돌:</strong> 기존 OS 기본 파이썬 버전(3.9 이하)에서 최신 Locust(v2.43.3) 구동이 불가능하여 시스템 영향 없는 독립 런타임 분리 필요</li>
-                    </ul>
-                </div>
+<div class="task-group"><div class="task-title">1. XR 콘텐츠 테스트 케이스 설계</div><ul><li>요구사항 분석 및 테스트 케이스 작성</li><li>3D 상호작용, 공간 인식, 렌더링 정상 동작 및 기기 호환성 검증</li></ul></div><div class="task-group"><div class="task-title">2. 산업·건축 시공용 XR 솔루션 검증</div><ul><li>3D 설계 모델 표출 상태 및 모바일 환경 검증</li><li>건축 현장 활용 시나리오 기반 기능 및 사용성 테스트</li></ul></div><div class="task-group"><div class="task-title">3. 교육·전시용 XR 콘텐츠 품질 검증</div><ul><li>교육용 콘텐츠 상호작용 및 UI/UX 검증</li><li>전시 환경의 서비스 정상 동작 및 기기 호환성 확인</li></ul></div><div class="task-group"><div class="task-title">4. 실시간 원격 협업 플랫폼 검증</div><ul><li>다중 사용자 접속 및 음성·영상 통신 검증</li><li>3D 에셋 공유 및 상호작용 기능 통합 테스트</li></ul></div></div>
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div class="job-title">금융 서비스 품질 검증 및 테스트 자동화 (나이스평가정보)</div>
+</div>
 
-                <div class="task-group">
-                    <div class="task-title">2. 해결 전략 및 분산 인프라 아키텍처 (Strategy)</div>
-                    <ul>
-                        <li><strong>AWS 크로스 리전 Master-Worker 클러스터 구축:</strong>
-                            <ul>
-                                <li><strong>Master (Seoul Region):</strong> 8089(웹 모니터링 콘솔), 5557(인바운드 분산 제어 통신) 포트를 바인딩하여 테스트 지휘 및 집계 전담</li>
-                                <li><strong>Worker (US West Region):</strong> 대상 호스트(<code>https://cdn-gateway.example.com</code>) 타겟팅 및 <code>--processes 8</code> 옵션으로 멀티프로세스를 확장해 1,000명 규모의 트래픽을 안전하게 분산 생성</li>
-                            </ul>
-                        </li>
-                        <li><strong>Python 3.11 가상환경 Side-by-Side 격리:</strong> 마스터 서버의 시스템 패키지 오염을 방지하기 위해 <code>deadsnakes PPA</code> 기반 Python 3.11 전용 가상환경을 독립 구성하여 최신 Locust 구동 환경 확보</li>
-                        <li><strong>점진적 가압(Spawn Rate) 전략 적용:</strong> 급격한 트래픽 스파이크로 인한 워커 CPU 급증을 방지하기 위해 스폰 레이트를 <code>0.2</code>(초당 0.2명 주입, 5초당 1명)로 정밀 튜닝하여 2시간 장기 내구 테스트 설계</li>
-                    </ul>
-                </div>
 
-                <div class="task-group">
-                    <div class="task-title">3. 트러블슈팅 및 스크립트 최적화 (Troubleshooting & Root Cause)</div>
-                    <ul>
-                        <li><strong>워커 메모리 OOM(Out of Memory) 방지를 위한 청크 스트리밍 도입:</strong>
+
+<div class="task-group"><div class="task-title">1. Python 기반 UI 테스트 자동화 및 서비스 모니터링</div><ul><li>나이스지키미 및 제휴 사이트 대상 자동화 스크립트 작성</li><li>일일 점검 자동화 및 테스트 결과 확인</li></ul></div><div class="task-group"><div class="task-title">2. mTworks 기반 모바일 테스트 자동화</div><ul><li>주요 시나리오별 자동화 스크립트 작성 및 다기종 단말 모니터링</li><li>앱 업데이트에 따른 회귀 테스트 및 결함 확인</li></ul></div><div class="task-group"><div class="task-title">3. Jira/Redmine 기반 결함 관리 및 QA 리포팅</div><ul><li>결함 등록, 추적 및 처리 현황 관리</li><li>주간·월간 검증 및 결함 현황 보고서 작성</li></ul></div></div>
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div class="job-title">금융 모바일 애플리케이션 품질 검증 및 결함 관리 (키움증권 영웅문S 리뉴얼 프로젝트)</div>
+</div>
+
+
+
+<div class="task-group"><div class="task-title">1. 요구사항 분석 기반 테스트 케이스 설계 및 관리</div><ul><li>기획서 및 기능 명세서 기반 정상·예외 테스트 케이스 작성</li><li>요구사항 변경에 따른 테스트 케이스 보완</li></ul></div><div class="task-group"><div class="task-title">2. Android/iOS 모바일 애플리케이션 품질 검증</div><ul><li>OS 버전 및 단말별 기능·호환성·사용성 검증</li><li>기능별 테스트, 통합 테스트 및 시스템 테스트 수행</li></ul></div><div class="task-group"><div class="task-title">3. Mantis 기반 결함 관리 및 이슈 분석</div><ul><li>발생 환경, 재현 절차 및 로그를 포함한 결함 리포트 작성</li><li>결함 심각도 및 우선순위 관리, 수정 사항 재검증</li></ul></div></div>
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div class="job-title">금융 데이터 솔루션 운영 및 품질 검증, 고객사 기술지원</div>
+</div>
+
+
+
+
+
+<div class="task-group"><div class="task-title">1. 코스콤 CheckExpert 기반 금융 데이터 서비스 운영</div><ul><li>실시간 시세 데이터 및 주요 지표 정상 동작 여부 모니터링</li><li>이상 징후 확인 및 유관 부서 전파</li></ul></div><div class="task-group"><div class="task-title">2. 거래소 시스템 고도화 프로젝트 기능 검증</div><ul><li>신규 및 개편 시스템의 기능 적합성 및 사용성 검증</li><li>고객 피드백 기반 개선 요구사항 확인</li></ul></div><div class="task-group"><div class="task-title">3. 고객사 원격 기술지원 및 장애 대응</div><ul><li>원격 접속을 통한 금융 솔루션 이용 중 발생하는 오류 진단 및 기술지원</li><li>고객 환경 및 장애 발생 조건 확인, 유관 부서 협업을 통한 정상화 지원</li></ul></div><div class="task-group"><div class="task-title">4. 글로벌 금융 시장 데이터 및 휴장일 정보 관리</div><ul><li>국가별 거래소 휴장일 정보 수집 및 금융 캘린더 관리</li><li>휴장일 정보의 정확성 확인 및 변경 사항 반영</li></ul></div><div class="task-group"><div class="task-title">5. 소프트웨어 결함 분석 및 품질 개선</div><ul><li>프로그램 오류 확인 및 수정 사항 회귀 테스트</li><li>반복 발생 오류 분석 및 개선 사항 전달</li></ul></div></div>
+</div>
+</section>
+<!-- 🛠️ 심층 트러블슈팅 사례 섹션 (토글 버튼 클릭 시 펼침) -->
+<section data-aos="fade-up" data-aos-duration="1000">
+<h2><i class="fas fa-tools"></i>심층 트러블슈팅 사례 (Troubleshooting)</h2>
+<button class="toggle-btn" id="toggleTroubleBtn">
+<span>트러블슈팅 사례 보기</span>
+<i class="fas fa-chevron-down"></i>
+</button>
+<div class="fold-content" id="troubleshooting-section">
+<!-- [Case 01] WireGuard UDP 대역폭 트러블슈팅 카드 -->
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div style="margin-bottom: 8px;">
+<span class="tag-pill primary">Network QA</span>
+<span class="tag-pill accent">Performance Bottleneck</span>
+</div>
+<div class="job-title">[Case 01] WireGuard VPN UDP 처리량 측정 및 QoS 정책 제안</div>
+</div>
+<div class="trouble-summary-grid">
+<div class="trouble-summary-item">
+<span>프로토콜 &amp; 도구</span>
+<p>WireGuard, UDP, iperf3</p>
+</div>
+<div class="trouble-summary-item">
+<span>가용 임계치 (Ceiling)</span>
+<p style="color: #cf222e;">204 Mbps (초과 시 유실률 79%+)</p>
+</div>
+<div class="trouble-summary-item">
+<span>품질 보증 결과 (Impact)</span>
+<p style="color: #1a7f37;">150Mbps QoS 상한선 제안</p>
+</div>
+</div>
+<div class="task-group">
+<div class="task-title">1. 문제 상황 및 검증 배경 (Context &amp; Challenge)</div>
+<ul>
+<li>대규모 트래픽 인입 시 WireGuard VPN 터널 및 게이트웨이의 UDP 실효 처리 한계와 장애 리스크를 사전 파악하기 위한 가용 임계점 측정 필요</li>
+<li><strong>방화벽 인바운드 차단 난관:</strong> 보안 게이트웨이 특성상 외부에서 유입되는 트래픽이 차단되어 일반적인 경로(Windows 클라이언트 ➔ Linux 게이트웨이) 송신 시 <code>Connection timed out</code> 발생 및 측정 불가</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">2. 해결 전략 및 테스트베드 설계 (Strategy)</div>
+<ul>
+<li><strong>송수신 역할 변경:</strong> 아웃바운드 허용 정책을 활용해 Windows PC를 수신 서버(<code>-s</code>)로 열고, Linux 게이트웨이에서 역방향으로 송신(<code>-c</code>)하도록 역할을 반전시켜 허용된 통신 방향에서 처리량 측정 환경 구성</li>
+<li><strong>점진적 가압 시나리오 수립:</strong> 시스템 마비를 방지하기 위해 3단계(50M~100M Baseline ➔ 300M~800M 임계점 추적 ➔ 1G 스트레스)로 부하를 점진적으로 주입</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">3. 측정 결과 및 장애 현상 분석 (Root Cause)</div>
+<div style="text-align: center; margin: 20px 0;">
+<img alt="방화벽 제약 환경에서의 UDP 처리량 측정" src="diagram_case01.png" style="max-width: 100%; height: auto; border: 1px solid #e1e4e8; border-radius: 8px; background-color: #ffffff; padding: 10px;"/>
+</div>
+<ul>
+<li><strong>Throughput Ceiling 식별:</strong> 송신 대역폭을 300M에서 1G까지 증설해도 수신 Bitrate는 <strong>204Mbps 구간에서 정체(Bottleneck Wall)</strong>되는 해당 테스트 환경에서의 처리량 정체 확인</li>
+<li><strong>세션 장애 현상 재현:</strong> 한계치 초과 유입 시 패킷 유실률이 <strong>최대 79% 이상</strong> 치솟으며, 800M~1G 구간에서 수신 처리량 완전 마비(<code>0.00 bits/sec</code>) 및 세션 거부로 터널 연결 장애 현상 확인</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">4. 조치 및 엔지니어링 임팩트 (Resolution &amp; Impact)</div>
+<ul>
+<li><strong>QoS 대역폭 상한선 가이드 수립:</strong> 게이트웨이 가용 한계치(204Mbps)의 70~80% 수준인 <strong>150Mbps QoS 상한선</strong>을 장애 위험 완화를 위한 설정값으로 제안</li>
+<li><strong>운영 및 테스트 표준화 가이드 자산화:</strong> Windows 공용/개인 방화벽 필수 예외 처리 절차 및 테스트 중 프로세스 행(Hang) 발생 시 강제 종료/세션 복구(프로세스 종료) 대응 매뉴얼 문서화 공유</li>
+</ul>
+</div>
+</div>
+<!-- [Case 02] Docker 기반 멀티 RDBMS 계정 동기화 트러블슈팅 카드 -->
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div style="margin-bottom: 8px;">
+<span class="tag-pill primary">Infra &amp; Virtualization</span>
+<span class="tag-pill accent">Docker / Multi-RDBMS</span>
+</div>
+<div class="job-title">[Case 02] Docker 기반 4종 RDBMS 테스트 환경 구축 및 ZTNA 계정 동기화 검증</div>
+</div>
+<div class="trouble-summary-grid">
+<div class="trouble-summary-item">
+<span>대상 DB 엔진 (4종)</span>
+<p>Oracle 21c, MS-SQL 2022, MariaDB 11.4, PostgreSQL 16.3</p>
+</div>
+<div class="trouble-summary-item">
+<span>구축 인프라 &amp; 도구</span>
+<p style="color: #836df3;">VMware ESXi (Ubuntu 22.04 VM), Docker Compose, DBeaver</p>
+</div>
+<div class="trouble-summary-item">
+<span>품질 검증 목표</span>
+<p style="color: #1a7f37;">DB 종류별 사용자 계정 동기화 기능 검증</p>
+</div>
+</div>
+<div class="task-group">
+<div class="task-title">1. 프로젝트 배경 및 테스트 인프라 아키텍처 설계</div>
+<ul>
+<li>고객사마다 상이한 기간계 DB 환경(Oracle, MS-SQL, MySQL 계열, PostgreSQL)에 대응하기 위해, 단일 VM 환경에서 4대 RDBMS를 격리·운용할 수 있는 통합 테스트베드 필요성 대두</li>
+<li><strong>Docker Compose 기반 원스톱 프로비저닝:</strong> VMware ESXi 상의 Ubuntu VM에 <code>docker-compose.yml</code> 파이프라인을 구축하여 포트 포워딩(1521, 1433, 3306, 5432) 및 초기 볼륨을 코드 기반으로 자동화 배포</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">2. 컨테이너 빌드 트러블슈팅 및 가용성 확보</div>
+<ul>
+<li><strong>Oracle 컨테이너 구동 실패 해결:</strong> <code>gvenzl/oracle-xe:21-slim</code> 구동 시 필수 환경변수(<code>APP_PASSWORD</code>) 누락으로 인한 컨테이너 크래시 분석 및 YAML 설정 보완을 통해 <code>XEPDB1 Pluggable DB</code> 정상 가동 완료</li>
+<li><strong>Docker 캐시/버전 충돌 해결:</strong> 이전 이미지 잔여 메타데이터로 인한 <code>KeyError: 'ContainerConfig'</code> 예외 발생 시, 컨테이너 재구성 파이프라인을 통해 충돌 볼륨을 완전 초기화하고 클린 빌드 표준 절차 수립</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">3. ZTNA 컨트롤러 사용자 계정(User Sync) 연동 검증</div>
+<ul>
+<li><strong>DB별 접속 설정 및 연동 검증:</strong> SID/Service Name 구분이 필요한 Oracle(<code>xepdb1</code>)부터 스키마·인코딩이 상이한 MS-SQL, MariaDB, PostgreSQL의 컨트롤러 연동 여부 확인</li>
+<li><strong>계정 동기화 수명 주기(Lifecycle) 테스트:</strong> DBeaver를 활용한 사용자 테이블() 시드 데이터(Insert/Update/Delete) 조작 후, ZTNA 컨트롤러 인가 정책 및 사용자 목록에 변경 사항 반영 여부 확인</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">4. 성과 및 가치 (Impact)</div>
+<ul>
+<li>각기 다른 4대 RDBMS 환경을 물리 서버나 개별 VM이 아닌 <strong>단일 호스트 컨테이너화</strong>함으로써 테스트 인프라 리소스 소모 및 환경 셋업 소요 시간 절감</li>
+<li>DB별 드라이버 호환성 및 계정 동기화 오류를 확인할 수 있는 테스트 환경 구성</li>
+</ul>
+</div>
+</div>
+<!-- [Case 03] 글로벌 분산 Locust 기반 CDN 대용량 파일 부하 테스트 -->
+<div class="card" data-aos="fade-up">
+<div class="card-header">
+<div style="margin-bottom: 8px;">
+<span class="tag-pill primary">Performance QA</span>
+<span class="tag-pill accent">Distributed Load Test</span>
+</div>
+<div class="job-title">[Case 03] AWS 크로스 리전(한국-미국) Locust 분산 클러스터 구축 및 180MB 이상 파일 다운로드 부하 테스트</div>
+</div>
+<div class="trouble-summary-grid">
+<div class="trouble-summary-item">
+<span>도구 &amp; 인프라</span>
+<p>Locust v2.43.3, Python 3.11, AWS Multi-Region</p>
+</div>
+<div class="trouble-summary-item">
+<span>부하 규모 (Target)</span>
+<p style="color: #cf222e;">VUser 1,000명 / 8개 Worker 프로세스 / 대용량 파일 스트리밍</p>
+</div>
+<div class="trouble-summary-item">
+<span>품질 보증 결과 (Impact)</span>
+<p style="color: #1a7f37;">워커 메모리 사용량 개선 및 2시간 테스트 수행</p>
+</div>
+</div>
+<div class="task-group">
+<div class="task-title">1. 문제 상황 및 검증 배경 (Context &amp; Challenge)</div>
+<ul>
+<li><strong>글로벌 CDN 엔드포인트 대상 부하 검증:</strong> 실제 서비스 인입 환경(해외 리전)을 모사하여 1,000명의 동시 사용자가 180MB+ 규모의 패키지 바이너리를 다운로드할 때의 인프라 임계치 계측 필요</li>
+<li><strong>단일 인젝터 장비의 자원 한계:</strong> 대용량 파일 동시 요청 시 로컬 부하 발생 장비의 CPU/메모리 고갈로 Locust 워커의 하트비트(Heartbeat) 유실 및 마스터 세션 단절 위험 발생</li>
+<li><strong>레거시 환경 의존성 충돌:</strong> 기존 OS 기본 파이썬 버전(3.9 이하)에서 최신 Locust(v2.43.3) 구동이 불가능하여 시스템 영향 없는 독립 런타임 분리 필요</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">2. 해결 전략 및 분산 인프라 아키텍처 (Strategy)</div>
+<ul>
+<li><strong>AWS 크로스 리전 Master-Worker 클러스터 구축:</strong>
+<ul>
+<li><strong>Master (Seoul Region):</strong> 8089(웹 모니터링 콘솔), 5557(인바운드 분산 제어 통신) 포트를 바인딩하여 테스트 지휘 및 집계 전담</li>
+<li><strong>Worker (US West Region):</strong> 대상 호스트(<code>https://cdn-gateway.example.com</code>) 타겟팅 및 <code>--processes 8</code> 옵션으로 멀티프로세스를 확장해 1,000명 규모의 트래픽을 안전하게 분산 생성</li>
+</ul>
+</li>
+<li><strong>Python 3.11 가상환경 Side-by-Side 격리:</strong> 마스터 서버의 시스템 패키지 오염을 방지하기 위해 <code>deadsnakes PPA</code> 기반 Python 3.11 전용 가상환경을 독립 구성하여 최신 Locust 구동 환경 확보</li>
+<li><strong>점진적 가압(Spawn Rate) 전략 적용:</strong> 급격한 트래픽 스파이크로 인한 워커 CPU 급증을 방지하기 위해 스폰 레이트를 <code>0.2</code>(초당 0.2명 주입, 5초당 1명)로 정밀 튜닝하여 2시간 장기 내구 테스트 설계</li>
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">3. 트러블슈팅 및 스크립트 최적화 (Troubleshooting &amp; Root Cause)</div>
+<ul>
+<li><strong>워커 메모리 OOM(Out of Memory) 방지를 위한 청크 스트리밍 도입:</strong>
                             180MB 이상의 대용량 파일을 일시에 메모리에 적재하는 기존 방식을 탈피하고, <code>stream=True</code> 설정 및 <strong>8KB 청크 단위 순회(<code>chunk_size=8192</code>)</strong> 파이프라인을 구축하여 수천 번의 동시 다운로드 중에도 워커 인스턴스의 메모리 점유율을 안정적으로 방어</li>
-                        <li><strong>과도한 RPS 유입으로 인한 인프라 병목 튜닝:</strong>
+<li><strong>과도한 RPS 유입으로 인한 인프라 병목 튜닝:</strong>
                             초기 <code>wait_time = between(0.1, 0.5)</code> 설정 시 타겟 게이트웨이 측 세션 인입 병목 및 패킷 지연이 관측되어, 실 사용자 다운로드 패턴에 부합하는 <code>between(1.0, 3.0)</code>으로 인터벌을 조정하여 안정적인 유효 처리량 확보</li>
-                    </ul>
-                </div>
-
-                <div class="task-group">
-                    <div class="task-title">4. 성과 및 가치 (Impact)</div>
-                    <ul>
-                        <li>크로스 리전 분산 부하 테스트 환경을 정립하여 해외 인입 트래픽에 대한 객관적인 CDN 전송 안정성 및 네트워크 처리 한계 지표 도출</li>
-                        <li>프로세스 분산 및 청크 스트리밍 최적화로 워커 노드의 리소스 고갈 없이 1,000 VUser 대상 2시간 장기 부하 테스트를 결함 없이 완주</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- 🎓 교육 이수 섹션 -->
-    <section data-aos="fade-up" data-aos-duration="1000">
-        <h2><i class="fas fa-graduation-cap"></i>교육 이수 (Education & Training)</h2>
-
-        <button id="toggleEduBtn" class="toggle-btn">
-            <span>교육 이수사항 보기</span>
-            <i class="fas fa-chevron-down"></i>
-        </button>
-
-        <div id="education-section" class="fold-content">
-            
-            <div class="card" data-aos="fade-up">
-                <div class="card-header edu-header-flex">
-                    <div class="job-title">
+</ul>
+</div>
+<div class="task-group">
+<div class="task-title">4. 성과 및 가치 (Impact)</div>
+<ul>
+<li>크로스 리전 분산 부하 테스트 환경을 정립하여 해외 인입 트래픽에 대한 CDN 다운로드 응답 시간 및 요청 처리 현황 확인</li>
+<li>프로세스 분산 및 청크 스트리밍 최적화로 워커 노드의 리소스 고갈 없이 2시간 장기 부하 테스트 수행 (목표 가상 사용자 1,000명)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 🎓 교육 이수 섹션 -->
+<section data-aos="fade-up" data-aos-duration="1000">
+<h2><i class="fas fa-graduation-cap"></i>교육 이수 (Education &amp; Training)</h2>
+<button class="toggle-btn" id="toggleEduBtn">
+<span>교육 이수사항 보기</span>
+<i class="fas fa-chevron-down"></i>
+</button>
+<div class="fold-content" id="education-section">
+<div class="card" data-aos="fade-up">
+<div class="card-header edu-header-flex">
+<div class="job-title">
                         소프트웨어 테스팅 전문가 양성과정
                         <span class="edu-inst">| 영등포여성인력개발센터</span>
-                    </div>
-                    <div class="edu-date">2025. 08 ~ 2025. 10</div>
-                </div>
-                <ul>
-                    <li>소프트웨어 테스팅의 원리, 프로세스, V모델 등 이론 학습 및 테스트 케이스 작성 실습 수행</li>
-                    <li>엑셀 함수·피벗테이블 활용을 통한 데이터 관리 및 보고서 작성 역량 강화</li>
-                    <li>애자일 방법론 기반의 테스트 프로세스 및 리스크 분석, 결함 리포팅 실습</li>
-                    <li>테스트 결과 보고 및 품질관리 절차 전반에 대한 실무 중심 학습</li>
-                    <li>ISTQB 국제 표준에 따른 자격증 대비 교육을 통해 체계적 테스트 지식 확보</li>
-                </ul>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header edu-header-flex">
-                    <div class="job-title">
+</div>
+<div class="edu-date">2025. 08 ~ 2025. 10</div>
+</div>
+<ul>
+<li>소프트웨어 테스팅의 원리, 프로세스, V모델 등 이론 학습 및 테스트 케이스 작성 실습 수행</li>
+<li>엑셀 함수·피벗테이블 활용을 통한 데이터 관리 및 보고서 작성 역량 강화</li>
+<li>애자일 방법론 기반의 테스트 프로세스 및 리스크 분석, 결함 리포팅 실습</li>
+<li>테스트 결과 보고 및 품질관리 절차 전반에 대한 실무 중심 학습</li>
+<li>ISTQB 국제 표준에 따른 자격증 대비 교육을 통해 체계적 테스트 지식 확보</li>
+</ul>
+</div>
+<div class="card" data-aos="fade-up">
+<div class="card-header edu-header-flex">
+<div class="job-title">
                         Jmeter 기반 성능 테스트 실무 기술 교육
                         <span class="edu-inst">| STA테스팅컨설팅</span>
-                    </div>
-                    <div class="edu-date">2025. 04 ~ 2025. 04</div>
-                </div>
-                <ul>
-                    <li>JMeter를 활용한 성능 테스트 계획 수립 및 시나리오 실행 실습 진행</li>
-                    <li>테스트 결과 분석 및 성능 테스트 보고서 작성 역량 강화</li>
-                </ul>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header edu-header-flex">
-                    <div class="job-title">
+</div>
+<div class="edu-date">2025. 04 ~ 2025. 04</div>
+</div>
+<ul>
+<li>JMeter를 활용한 성능 테스트 계획 수립 및 시나리오 실행 실습 진행</li>
+<li>테스트 결과 분석 및 성능 테스트 보고서 작성 역량 강화</li>
+</ul>
+</div>
+<div class="card" data-aos="fade-up">
+<div class="card-header edu-header-flex">
+<div class="job-title">
                         소프트웨어 품질향상을 위한 프로세스 관리 실무
                         <span class="edu-inst">| 한국소프트웨어산업협회</span>
-                    </div>
-                    <div class="edu-date">2024. 04 ~ 2024. 04</div>
-                </div>
-                <ul>
-                    <li>IT 제품 및 서비스의 지속적 제공 역량 강화를 위한 프로세스 수립 및 개선 수행</li>
-                    <li>관련 정책, 절차, 지침, 지표 등을 체계적으로 개발하여 품질관리 기반 마련</li>
-                    <li>안정적 서비스 운영을 위한 IT 관리 및 지속 개선 능력 확보</li>
-                </ul>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header edu-header-flex">
-                    <div class="job-title">
+</div>
+<div class="edu-date">2024. 04 ~ 2024. 04</div>
+</div>
+<ul>
+<li>IT 제품 및 서비스의 지속적 제공 역량 강화를 위한 프로세스 수립 및 개선 수행</li>
+<li>관련 정책, 절차, 지침, 지표 등을 체계적으로 개발하여 품질관리 기반 마련</li>
+<li>안정적 서비스 운영을 위한 IT 관리 및 지속 개선 능력 확보</li>
+</ul>
+</div>
+<div class="card" data-aos="fade-up">
+<div class="card-header edu-header-flex">
+<div class="job-title">
                         파이썬 통계분석 초급과정
                         <span class="edu-inst">| 마소캠퍼스</span>
-                    </div>
-                    <div class="edu-date">2023. 07 ~ 2023. 07</div>
-                </div>
-                <ul>
-                    <li>Python Pandas를 활용한 데이터프레임 생성, 탐색, 자료형 변환 및 결측치 처리 이론 학습</li>
-                    <li>실습 중심의 데이터 테이블 분석 및 전처리 기술 향상</li>
-                </ul>
-            </div>
-
-            <div class="card" data-aos="fade-up">
-                <div class="card-header edu-header-flex">
-                    <div class="job-title">
+</div>
+<div class="edu-date">2023. 07 ~ 2023. 07</div>
+</div>
+<ul>
+<li>Python Pandas를 활용한 데이터프레임 생성, 탐색, 자료형 변환 및 결측치 처리 이론 학습</li>
+<li>실습 중심의 데이터 테이블 분석 및 전처리 기술 향상</li>
+</ul>
+</div>
+<div class="card" data-aos="fade-up">
+<div class="card-header edu-header-flex">
+<div class="job-title">
                         파이썬 기반 데이터 전처리 실무
                         <span class="edu-inst">| 마소캠퍼스</span>
-                    </div>
-                    <div class="edu-date">2022. 05 ~ 2022. 05</div>
-                </div>
-                <ul>
-                    <li>파이썬 전처리 개발환경 이해 및 프로그래밍 실습 (pandas, numpy 오픈소스 라이브러리 실습)</li>
-                </ul>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ⬆️ 위로가기 버튼 마크업 -->
-    <button id="btnTop" class="btn-top" title="맨 위로 이동">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
+</div>
+<div class="edu-date">2022. 05 ~ 2022. 05</div>
+</div>
+<ul>
+<li>파이썬 전처리 개발환경 이해 및 프로그래밍 실습 (pandas, numpy 오픈소스 라이브러리 실습)</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- ⬆️ 위로가기 버튼 마크업 -->
+<button class="btn-top" id="btnTop" title="맨 위로 이동">
+<i class="fas fa-arrow-up"></i>
+</button>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
         // 애니메이션 초기화
         AOS.init({
             once: true, 
